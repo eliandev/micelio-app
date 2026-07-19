@@ -7,6 +7,14 @@ persistente que se expande con tu constancia. Si abandonás antes de tiempo, el
 hongo se marchita y no cuenta.
 
 > Reto 8 (Vibecoders / Platzi) — clon funcional construido dirigiendo **Claude Code**.
+> Autoría: **eliandev**.
+
+<p align="center">
+  <img src="docs/screenshots/01-hero.png" width="32%" alt="Pantalla principal: elegí qué especie cultivar y arrancá el timer" />
+  <img src="docs/screenshots/02-growing.png" width="32%" alt="El hongo creciendo mientras corre la sesión de enfoque" />
+  <img src="docs/screenshots/03-harvest.png" width="32%" alt="Cosecha: el hongo completo, un dato real y el desbloqueo de una nueva especie" />
+</p>
+<p align="center"><sub><i>Elegí la especie → concentrate mientras crece → cosechá, aprendé un dato y desbloqueá especies nuevas.</i></sub></p>
 
 ---
 
@@ -26,6 +34,25 @@ hongo se marchita y no cuenta.
 - 🕸️ Una **red de micelio persistente** en vez de un árbol solitario, con fondo de hebras conectadas.
 - 📸 **Carta compartible**: genera un **PNG** de tu colección (con las mismas ilustraciones) para postear en redes.
 - Confirmación al abandonar (que además pausa el timer), chime suave al completar y esporas flotando mientras te concentrás.
+
+### 📖 La Guía de hongos
+
+Una enciclopedia viva que se llena a medida que cultivás. Cada especie trae su nombre
+científico, su categoría y un dato real y memorable. Las que todavía no descubriste
+aparecen como siluetas misteriosas que invitan a seguir enfocándote.
+
+<p align="center">
+  <img src="docs/screenshots/05-guide.png" width="70%" alt="Guía de hongos: tarjetas con ilustración, nombre científico, categoría y dato educativo; las bloqueadas son siluetas" />
+</p>
+
+### 🕸️ Tu micelio
+
+Cada sesión completada suma un hongo a tu red persistente, con las hebras del micelio
+conectándolos de fondo.
+
+<p align="center">
+  <img src="docs/screenshots/04-micelio.png" width="80%" alt="Grilla Tu micelio con los hongos cultivados conectados por hebras" />
+</p>
 
 ---
 
@@ -108,6 +135,7 @@ Todos los colores y tipografías viven como variables CSS en `src/index.css`.
 > plantás una espora que crece en un hongo durante cada sesión, y cada sesión
 > completada suma un hongo a tu "micelio", una red persistente que se expande con
 > tu constancia. Si abandonás antes de tiempo, el hongo se marchita.
+> **Autoría:** eliandev.
 > **Agente usado:** Claude Code (dirigí el desarrollo paso a paso).
 > **Mis mejoras:** 12 especies reales ilustradas que se desbloquean como colección
 > (elegís cuál cultivar), una Guía de hongos educativa con datos reales de cada
@@ -118,4 +146,4 @@ Todos los colores y tipografías viven como variables CSS en `src/index.css`.
 
 ---
 
-Hecho dirigiendo **Claude Code**. Clon de Forest con 💛 y muchos hongos.
+Hecho por **eliandev**, dirigiendo **Claude Code**. Clon de Forest con 💛 y muchos hongos.

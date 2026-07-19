@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Micelio — timer de enfoque estilo Forest con identidad Fungi. Planta esporas, cultiva hongos y expande tu micelio.",
+  "author": "eliandev",
   "type": "module",
   "scripts": {
     "dev": "vite",
