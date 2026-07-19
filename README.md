@@ -8,6 +8,8 @@ hongo se marchita y no cuenta.
 
 > Reto 8 (Vibecoders / Platzi) — clon funcional construido dirigiendo **Claude Code**.
 > Autoría: **eliandev**.
+>
+> 🔗 **Probalo (sin cuenta):** https://micelio-app.vercel.app · 💻 **Repo:** https://github.com/eliandev/micelio-app
 
 <p align="center">
   <img src="docs/screenshots/01-hero.png" width="32%" alt="Pantalla principal: elegí qué especie cultivar y arrancá el timer" />
@@ -141,7 +143,7 @@ Todos los colores y tipografías viven como variables CSS en `src/index.css`.
 > (elegís cuál cultivar), una Guía de hongos educativa con datos reales de cada
 > especie (¡la app te enseña micología mientras te concentrás!), y una carta PNG
 > compartible de tu colección.
-> 🔗 App: [link Vercel] · 💻 Repo: [link GitHub] · 🎥 Demo: [link video]
+> 🔗 App: https://micelio-app.vercel.app · 💻 Repo: https://github.com/eliandev/micelio-app
 > ¡Cualquiera puede votar, sin suscripción!
 
 ---
